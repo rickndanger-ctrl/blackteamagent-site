@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-15T23:32:20Z",
+  "entries": [
+    {
+      "id": "godot-blender-gamedev",
+      "kind": "skill",
+      "name": "Godot & Blender Game Development",
+      "description": "Build and validate Godot 4 games with headless Blender exports and Black Team tools.",
+      "category": "Gaming",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/godot-blender-gamedev/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-godot",
+        "bt-blender-export"
+      ],
+      "skill": {
+        "url": "./skills/godot-blender-gamedev/SKILL.md",
+        "sha256": "fe93d6258646f2965fd10d2446c12c2ae02213e6b9880c3aa5c099ce84b6557a",
+        "characters": 1633
+      }
+    },
+    {
+      "id": "local-media-studio",
+      "kind": "skill",
+      "name": "Local Media Studio",
+      "description": "Generate images and video with bt-media, inspect outputs, and respect source and usage rules.",
+      "category": "Media",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/local-media-studio/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-media"
+      ],
+      "skill": {
+        "url": "./skills/local-media-studio/SKILL.md",
+        "sha256": "2fe544c818a6d44f770ff9d313f330c653e959946b8659d44e50ada906c6bc62",
+        "characters": 953
+      }
+    },
+    {
+      "id": "visual-research-before-building",
+      "kind": "skill",
+      "name": "Visual Research Before Building",
+      "description": "Research visual references and check licenses before building interfaces and 3D scenes.",
+      "category": "Research",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/visual-research-before-building/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-web",
+        "bt-blender-export"
+      ],
+      "skill": {
+        "url": "./skills/visual-research-before-building/SKILL.md",
+        "sha256": "7dfacdbdf22d35397492d9839b6a6a27505034e82ecd1d23edcf0fccc0a5e119",
+        "characters": 979
+      }
+    },
+    {
+      "id": "frontier-dev-workflow",
+      "kind": "skill",
+      "name": "Frontier Development Workflow",
+      "description": "Inspect, plan, implement, and verify changes while preserving the desktop and existing work.",
+      "category": "DevOps",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/frontier-dev-workflow/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-doctor"
+      ],
+      "skill": {
+        "url": "./skills/frontier-dev-workflow/SKILL.md",
+        "sha256": "5858113ac2cb35c5757cbc918aba32a223b32dee621737114b73ae166b79f65f",
+        "characters": 960
+      }
+    },
+    {
+      "id": "github-mcp",
+      "kind": "mcp",
+      "name": "GitHub MCP",
+      "description": "GitHub repository tools. This requested legacy server is archived and deprecated; prefer GitHub’s maintained official server.",
+      "category": "DevOps",
+      "version": "2025.4.8",
+      "license": "MIT",
+      "author": "Model Context Protocol",
+      "sourceUrl": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/github",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "npx"
+      ],
+      "mcp": {
+        "transport": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-github"
+        ],
+        "requiredSecrets": [
+          {
+            "env": "GITHUB_PERSONAL_ACCESS_TOKEN",
+            "label": "GitHub personal access token",
+            "helpUrl": "https://github.com/settings/personal-access-tokens"
+          }
+        ]
+      }
+    },
+    {
+      "id": "playwright-mcp",
+      "kind": "mcp",
+      "name": "Playwright MCP",
+      "description": "Automate and inspect web pages using Microsoft’s Playwright browser tools.",
+      "category": "DevOps",
+      "version": "0.0.87",
+      "license": "Apache-2.0",
+      "author": "Microsoft",
+      "sourceUrl": "https://playwright.dev/mcp/installation",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "npx"
+      ],
+      "mcp": {
+        "transport": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "@playwright/mcp"
+        ],
+        "requiredSecrets": []
+      }
+    },
+    {
+      "id": "cloudflare-mcp",
+      "kind": "mcp",
+      "name": "Cloudflare Docs MCP",
+      "description": "Search Cloudflare documentation through its hosted MCP server and the mcp-remote bridge. License applies to the bridge.",
+      "category": "Research",
+      "version": "0.18.3",
+      "license": "MIT",
+      "author": "Cloudflare / mcp-remote contributors",
+      "sourceUrl": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "npx"
+      ],
+      "mcp": {
+        "transport": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "mcp-remote",
+          "https://docs.mcp.cloudflare.com/mcp"
+        ],
+        "requiredSecrets": []
+      }
+    },
+    {
+      "id": "supabase-mcp",
+      "kind": "mcp",
+      "name": "Supabase MCP",
+      "description": "Connect to Supabase projects using the self-hosted MCP package. Supabase recommends its hosted OAuth server for new setups.",
+      "category": "Data",
+      "version": "0.21.0",
+      "license": "Apache-2.0",
+      "author": "Supabase",
+      "sourceUrl": "https://github.com/supabase/mcp",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "npx"
+      ],
+      "mcp": {
+        "transport": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "@supabase/mcp-server-supabase"
+        ],
+        "requiredSecrets": [
+          {
+            "env": "SUPABASE_ACCESS_TOKEN",
+            "label": "Supabase personal access token",
+            "helpUrl": "https://supabase.com/dashboard/account/tokens"
+          }
+        ]
+      }
+    },
+    {
+      "id": "postgres-mcp",
+      "kind": "mcp",
+      "name": "Postgres MCP",
+      "description": "Archived, deprecated reference server. Replace the connection URL placeholder manually; URLs can contain credentials.",
+      "category": "Data",
+      "version": "0.6.2",
+      "license": "MIT",
+      "author": "Model Context Protocol",
+      "sourceUrl": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/postgres",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "npx"
+      ],
+      "mcp": {
+        "transport": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-postgres",
+          "<POSTGRES_CONNECTION_URL>"
+        ],
+        "requiredSecrets": []
+      },
+      "manualConfiguration": "Replace the connection URL placeholder before use. The server requires a positional argument; it does not read a connection URL environment variable."
+    },
+    {
+      "id": "sqlite-mcp",
+      "kind": "mcp",
+      "name": "SQLite MCP",
+      "description": "Archived SQLite reference server. Replace the database path placeholder with the path you intend to use.",
+      "category": "Data",
+      "version": "2025.4.25",
+      "license": "MIT",
+      "author": "Model Context Protocol",
+      "sourceUrl": "https://pypi.org/project/mcp-server-sqlite/",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "uvx"
+      ],
+      "mcp": {
+        "transport": "stdio",
+        "command": "uvx",
+        "args": [
+          "mcp-server-sqlite",
+          "--db-path",
+          "<PATH_TO_SQLITE_DB>"
+        ],
+        "requiredSecrets": []
+      },
+      "manualConfiguration": "Replace the database path placeholder before use."
+    },
+    {
+      "id": "stripe-mcp",
+      "kind": "mcp",
+      "name": "Stripe MCP",
+      "description": "Stripe’s legacy local MCP server is deprecated and unmaintained; Stripe recommends its hosted MCP server.",
+      "category": "DevOps",
+      "version": "0.3.4",
+      "license": "MIT",
+      "author": "Stripe",
+      "sourceUrl": "https://www.npmjs.com/package/@stripe/mcp",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "npx"
+      ],
+      "mcp": {
+        "transport": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "@stripe/mcp"
+        ],
+        "requiredSecrets": [
+          {
+            "env": "STRIPE_SECRET_KEY",
+            "label": "Stripe restricted API key",
+            "helpUrl": "https://docs.stripe.com/keys"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figma-mcp",
+      "kind": "mcp",
+      "name": "Framelink MCP for Figma",
+      "description": "Read Figma design context using Framelink’s third-party open-source server.",
+      "category": "Design",
+      "version": "0.13.2",
+      "license": "MIT",
+      "author": "Framelink / GLips",
+      "sourceUrl": "https://github.com/GLips/Figma-Context-MCP",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "npx"
+      ],
+      "mcp": {
+        "transport": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "figma-developer-mcp",
+          "--stdio"
+        ],
+        "requiredSecrets": [
+          {
+            "env": "FIGMA_API_KEY",
+            "label": "Figma personal access token",
+            "helpUrl": "https://help.figma.com/hc/en-us/articles/8085703771159-Manage-personal-access-tokens"
+          }
+        ]
+      }
+    },
+    {
+      "id": "notion-mcp",
+      "kind": "mcp",
+      "name": "Notion MCP",
+      "description": "Notion’s self-hosted API server; Notion recommends its hosted server and no longer actively maintains this package.",
+      "category": "Data",
+      "version": "2.6.2",
+      "license": "MIT",
+      "author": "Notion",
+      "sourceUrl": "https://github.com/makenotion/notion-mcp-server",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "npx"
+      ],
+      "mcp": {
+        "transport": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "@notionhq/notion-mcp-server"
+        ],
+        "requiredSecrets": [
+          {
+            "env": "NOTION_TOKEN",
+            "label": "Notion integration token",
+            "helpUrl": "https://www.notion.so/profile/integrations"
+          }
+        ]
+      }
+    },
+    {
+      "id": "linear-mcp",
+      "kind": "mcp",
+      "name": "Linear MCP",
+      "description": "Connect to Linear’s hosted MCP server through mcp-remote. A browser OAuth sign-in is required; the license applies to the bridge.",
+      "category": "DevOps",
+      "version": "0.18.3",
+      "license": "MIT",
+      "author": "Linear / mcp-remote contributors",
+      "sourceUrl": "https://linear.app/docs/mcp",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "npx"
+      ],
+      "mcp": {
+        "transport": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "mcp-remote",
+          "https://mcp.linear.app/mcp"
+        ],
+        "requiredSecrets": []
+      }
+    }
+  ]
+}

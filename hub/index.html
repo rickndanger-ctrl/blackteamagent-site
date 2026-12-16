@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore skills and MCP servers for Black Team.">
+  <title>Catalog — Black Team</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="Black Team Agent home"><img src="../black-team-mark.png" width="36" height="36" alt=""><span class="wordmark"><span class="slash">/</span>blackteam</span></a>
+      <nav aria-label="Main"><a class="home-link" href="/">Home</a></nav>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro" aria-labelledby="page-title">
+      <div><h1 id="page-title">Skills &amp; Hub</h1><p class="intro-copy">Explore skills and MCP servers for Black Team. Inspect the details and install what you need.</p></div>
+    </section>
+    <section class="catalog" aria-labelledby="catalog-title">
+      <div class="catalog-heading"><div><h2 id="catalog-title">Explore the catalog</h2><p>Skills and tools, ready to inspect.</p></div><p id="result-count" class="result-count" aria-live="polite">Loading catalog…</p></div>
+      <div class="controls">
+        <label class="search"><span class="search-icon" aria-hidden="true"></span><span class="sr-only">Search catalog</span><input id="search" type="search" placeholder="Search skills and servers" autocomplete="off"></label>
+        <div class="filters" role="group" aria-label="Filter catalog">
+          <button class="filter active" type="button" data-filter="All" aria-pressed="true">All</button><button class="filter" type="button" data-filter="Skills" aria-pressed="false">Skills</button><button class="filter" type="button" data-filter="MCP Servers" aria-pressed="false">MCP Servers</button><button class="filter" type="button" data-filter="Gaming" aria-pressed="false">Gaming</button><button class="filter" type="button" data-filter="DevOps" aria-pressed="false">DevOps</button><button class="filter" type="button" data-filter="Media" aria-pressed="false">Media</button><button class="filter" type="button" data-filter="Research" aria-pressed="false">Research</button><button class="filter" type="button" data-filter="Data" aria-pressed="false">Data</button><button class="filter" type="button" data-filter="Design" aria-pressed="false">Design</button>
+        </div>
+      </div>
+      <div id="catalog-status" class="status" role="status">Loading the catalog…</div>
+      <div id="cards" class="cards"></div>
+    </section>
+    <section class="models" aria-labelledby="models-title">
+      <h2 id="models-title">Local Models &mdash; Qwen4 Turbo 192E</h2>
+      <p class="model-intro">A local model configuration measured on a 16 GB M4 Mac mini.</p>
+      <div class="model-card">
+        <div class="model-heading"><h3>Qwen4 Turbo 192E</h3><span class="hosting-badge">Hosted on HuggingFace (upload link coming)</span></div>
+        <dl class="model-specs">
+          <div><dt>Pruned 192E main shard</dt><dd>8.42 GiB</dd></div>
+          <div><dt>Shared engram shard</dt><dd>11.52 GB</dd></div>
+          <div><dt>Measured speed on Mini 2</dt><dd>32.56 tok/s</dd></div>
+        </dl>
+        <p class="model-license">Apache-2.0 &middot; Qwen and Unsloth</p>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer"><span class="wordmark"><span class="slash">/</span>blackteam</span><a href="/">Black Team Agent home</a></footer>
+</body>
+</html>
