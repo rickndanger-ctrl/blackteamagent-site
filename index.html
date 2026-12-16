@@ -23,8 +23,8 @@
   <link rel="icon" href="/favicon.png?v=ghost1" type="image/png" sizes="64x64">
   <link rel="icon" href="/black-team-192.png?v=ghost1" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=ghost1" sizes="180x180">
-  <link rel="stylesheet" href="/site.css?v=ghost1">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="/site.css?v=access1">
+  <script src="site.js?v=access1" defer></script>
   <script src="motion.js?v=ghost1" defer></script>
 </head>
 <body data-version="0.1.0-alpha.31">
@@ -46,11 +46,11 @@
   <section class="hero" id="top" aria-labelledby="hero-title">
     <h1 id="hero-title">Put your local model <em>to work.</em></h1>
     <p class="lede">Run AI on your Mac or Linux PC. Search a project, edit code and run tests with a model you choose.</p>
-    <div class="downloads"><a class="btn mac" data-dl="mac" href="https://github.com/rickndanger-ctrl/black-team/releases"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for macOS</a><a class="btn linux" data-dl="linux" href="https://github.com/rickndanger-ctrl/black-team/releases"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Linux</a></div>
-    <p class="meta"><a href="https://github.com/rickndanger-ctrl/black-team/releases"><span data-version-text>0.1.0-alpha.31</span></a> · Apple Silicon &amp; Linux x86-64</p>
+    <div class="downloads"><a class="btn mac" href="#mac-guide"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-2-2-6-2-10-1v14c4-1 8-1 10 1 2-2 6-2 10-1V5c-4-1-8-1-10 1v14"/></svg>macOS install guide</a><a class="btn linux" href="#linux-guide"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-2-2-6-2-10-1v14c4-1 8-1 10 1 2-2 6-2 10-1V5c-4-1-8-1-10 1v14"/></svg>Linux install guide</a></div>
+    <p class="meta">Private alpha · <a href="#access">Who can download?</a></p>
     <figure class="spotlight">
       <a class="screen" href="img/mac-chat.png?v=ghost1"><img src="img/mac-chat.png?v=ghost1" width="1100" height="730" fetchpriority="high" alt="Black Team’s Ghost theme on Mac. Node above Ready to work, with Chat, Code and Agent tabs."></a>
-      <figcaption>Ghost on macOS · Select to enlarge. This preview shows a newer interface than the public alpha.</figcaption>
+      <figcaption>Ghost on macOS · Select to enlarge. This preview shows a newer interface than the private alpha.</figcaption>
     </figure>
   </section>
 
@@ -132,7 +132,7 @@
 </section>
 <section class="block" id="new" aria-labelledby="new-title">
   <h2 id="new-title">What's new</h2>
-  <p class="intro">New in <span data-version-text>0.1.0-alpha.31</span>. The full list is in the <a href="https://github.com/rickndanger-ctrl/black-team/blob/main/CHANGELOG.md">changelog</a>.</p>
+  <p class="intro">Release notes for the private alpha, version <span data-version-text>0.1.0-alpha.31</span>.</p>
 <details class="fold">
   <summary>Changes in this alpha</summary>
   <ul class="rules">
@@ -151,7 +151,7 @@
 </details></section>
 <section class="block" id="next" aria-labelledby="next-title">
   <h2 id="next-title">Also in this release</h2>
-  <p class="intro">Built and run on our own machines first, and now in the <span data-version-text>0.1.0-alpha.31</span> download.</p>
+  <p class="intro">These features are included in <span data-version-text>0.1.0-alpha.31</span>.</p>
   <figure class="showcase">
     <a class="screen" href="img/linux-lend.png"><img src="img/linux-lend.png" width="1414" height="420" loading="lazy" alt="The lend-memory slider on a Linux PC, set to 25 GiB in the Optimal zone, between Safe and Pushing It"></a>
     <figcaption>A Linux PC lending 25 GiB to a Mac's cluster.</figcaption>
@@ -182,26 +182,30 @@
 </details></section>
 <section class="block" id="install" aria-labelledby="install-title">
   <h2 id="install-title">Install Black Team.</h2>
-  <p class="note">This is alpha software. Read the <a href="https://github.com/rickndanger-ctrl/black-team/blob/main/docs/VERIFICATION.md">verification and known limits</a> before relying on it.</p>
+  <div id="access">
+    <h3>Private alpha · <span data-version-text>0.1.0-alpha.31</span></h3>
+    <p>The Mac and Linux installers and their checksums aren’t available for public download. These instructions are for people who already have the files or access to the private repository.</p>
+    <p>Already have repository access? <a href="https://github.com/login?return_to=%2Frickndanger-ctrl%2Fblack-team%2Freleases%2Ftag%2Fv0.1.0-alpha.31">Sign in to GitHub for the private release</a>. Signing in alone doesn’t grant access.</p>
+  </div>
   <p class="intro">Black Team Agent does not bundle models or llama.cpp runtimes. You find or download those yourself, from Models. Each release also has a <code>.sha256</code> file to check your download.</p>
 
   <div class="platforms">
-    <article class="platform">
+    <article class="platform" id="linux-guide">
       <h3>Linux (x86-64)</h3>
       <ol>
-        <li>Download <code data-file="linux">black-team-<span data-version-text>0.1.0-alpha.31</span>-linux-x64.tar.gz</code> and its <code>.sha256</code> file into one folder. <a data-dl="linux" href="https://github.com/rickndanger-ctrl/black-team/releases">Open the releases page</a> if the links do not work.</li>
+        <li>Save <code data-file="linux">black-team-<span data-version-text>0.1.0-alpha.31</span>-linux-x64.tar.gz</code> and its <code>.sha256</code> file into one folder. <a href="#access">Check release access</a>.</li>
         <li>Check it: <code>sha256sum -c black-team-<span data-version-text>0.1.0-alpha.31</span>-linux-x64.tar.gz.sha256</code></li>
         <li>Extract it: <code>tar -xzf black-team-<span data-version-text>0.1.0-alpha.31</span>-linux-x64.tar.gz</code></li>
         <li>From the extracted folder, run <code>./install.sh</code>. No administrator access is needed. Open <strong>Black Team</strong> from your applications menu, or run <code>~/.local/bin/black-team-desktop</code>.</li>
       </ol>
-      <p class="small">Updating: quit the app, extract the newer archive and run its <code>./install.sh</code>. Your data stays in place. <code>black-team-desktop --rollback</code> returns to the previous release. On Ubuntu 24.04 and later the window may need a one-time sandbox step; see the <a href="https://github.com/rickndanger-ctrl/black-team/blob/main/docs/DISTRIBUTION.md">installation notes</a>.</p>
+      <p class="small">Updating: quit the app, extract the newer archive and run its <code>./install.sh</code>. Your data stays in place. <code>black-team-desktop --rollback</code> returns to the previous release. On Ubuntu 24.04 and later, run <code>./install.sh --sandbox-status</code> to check sandbox support. Keep sandbox protection enabled.</p>
       <p class="small">The installer also links the <code>black-team</code> terminal command next to <code>black-team-desktop</code> when that name is free. The Mac app includes it, as shown in the macOS steps.</p>
     </article>
 
-    <article class="platform">
+    <article class="platform" id="mac-guide">
       <h3>macOS (Apple Silicon)</h3>
       <ol>
-        <li>Download <code data-file="mac">Black-Team-<span data-version-text>0.1.0-alpha.31</span>-mac-arm64.zip</code> and its <code>.sha256</code> file. <a data-dl="mac" href="https://github.com/rickndanger-ctrl/black-team/releases">Open the releases page</a> if the links do not work.</li>
+        <li>Save <code data-file="mac">Black-Team-<span data-version-text>0.1.0-alpha.31</span>-mac-arm64.zip</code> and its <code>.sha256</code> file. <a href="#access">Check release access</a>.</li>
         <li>Check it: <code>shasum -a 256 -c Black-Team-<span data-version-text>0.1.0-alpha.31</span>-mac-arm64.zip.sha256</code></li>
         <li>Unzip it and move <strong>Black Team.app</strong> to Applications. The app is signed and notarized by Apple.</li>
         <li>To use the terminal command, run once: <code>/Applications/Black\ Team.app/Contents/MacOS/black-team install-command</code></li>
@@ -211,12 +215,12 @@
 
   <div class="after">
     <h3>Connect your first model</h3>
-    <p>On first start, Models lists the local model servers and model files it finds on your computer. Choose one, or download a starter model, then open Chat. Ollama and llama.cpp servers are found at their usual local addresses. The <a href="https://github.com/rickndanger-ctrl/black-team/blob/main/docs/MODELS.md">model setup guide</a> explains the rest.</p>
+    <p>On first start, Models lists the local model servers and model files it finds on your computer. Choose one, or download a starter model, then open Chat. Ollama and llama.cpp servers are found at their usual local addresses. See <a href="#what">how to choose a model and review changes</a>.</p>
   </div>
 </section>
 <section class="block" id="privacy" aria-labelledby="privacy-title">
   <h2 id="privacy-title">Privacy and permissions</h2>
-  <p class="intro">With a model running on this computer, inference happens here. The <a href="privacy.html">privacy page</a> has more, and the full rules are in <a href="https://github.com/rickndanger-ctrl/black-team/blob/main/docs/PRIVACY.md">docs/PRIVACY.md</a>.</p>
+  <p class="intro">With a model running on this computer, inference happens here. For details about this site, read <a href="privacy.html">website privacy</a>.</p>
   <ul class="rules">
     <li>If you point Black Team at a separate server, your model requests go to that server.</li>
     <li>Zero analytics, zero telemetry. Black Team does not phone home, and there is no Black Team account.</li>
@@ -232,7 +236,7 @@
   <div><a class="brand" href="/" aria-label="Black Team home"><img width="46" height="46" src="/mark-ghost.svg?v=ghost1" alt="">Black Team</a><span>Alpha software</span></div>
   <nav aria-label="More">
     <a href="/#what">How it works</a><a href="/#watch">Demo</a><a href="/#screens">Screens</a><a href="/#new">What’s new</a><a href="/#next">Also in this release</a><a href="/#install">Install</a>
-    <a href="/hub/">Skills &amp; Hub</a><a href="https://github.com/rickndanger-ctrl/black-team">Source on GitHub</a><a href="https://github.com/rickndanger-ctrl/black-team/releases">Releases</a><a href="/#privacy">Privacy and permissions</a><a href="https://github.com/rickndanger-ctrl/black-team/blob/main/docs/PRIVACY.md">Privacy rules</a><a href="/privacy.html">Website privacy</a>
+    <a href="/hub/">Skills &amp; Hub</a><a href="/#access">Release access</a><a href="/#privacy">Privacy and permissions</a><a href="/privacy.html">Website privacy</a>
   </nav>
   <p>GNU Affero General Public License, version 3 (AGPL-3.0-only). Copyright © 2026 the Black Team authors. Third-party components keep their own licences.</p>
 </footer>

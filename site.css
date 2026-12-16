@@ -105,3 +105,8 @@ code {font: .88em/1.5 var(--font-mono);color:var(--accent-2)}
   .meta a:last-child {display:inline-block}
   .hero::before {top:244px}
 }
+
+#access {margin:32px 0 22px;max-width:76ch}
+#access h3 {color:var(--accent-2)}
+#access p {margin-top:12px}
+#access,.platform {scroll-margin-top:28px}
