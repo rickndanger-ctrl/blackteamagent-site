@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T07:58:22Z",
+  "updatedAt": "2026-12-16T08:00:46Z",
   "entries": [
     {
       "id": "godot-blender-gamedev",
@@ -790,8 +790,8 @@
       ],
       "skill": {
         "url": "./skills/harness-tool-router/SKILL.md",
-        "sha256": "60538ea3de0167756a9e2192956c4c38d0e7d5574de0f43331cb9c7beeb4a1d1",
-        "characters": 2955
+        "sha256": "ff212bdc298cf40fd2bcd28dad72dff42309744ca6cefa748594cca39ba46312",
+        "characters": 2949
       }
     },
     {

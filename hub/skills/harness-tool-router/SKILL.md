@@ -22,5 +22,5 @@ Run `bt-doctor --json` if unsure what is installed on this machine. Never guess 
 | **Computer Use (Desktop)** | Hermes `computer_use` (opt-in) | `frontier-dev-workflow` | Prefer headless CLIs first; never steal desktop focus silently. |
 
 ## Memory & Context Rules
-- **Persistent memory:** Use Black Team's built-in memory vault automatically. Do not enable a second memory plugin and never read or write `~/.local/share/black-team/vault` directly.
+- **Persistent memory:** Use Black Team's built-in memory vault automatically. Do not enable a second memory plugin and never read or write the private vault directory directly.
 - **Context hygiene:** Write large outputs (`bt-pack`, `bt-ingest`, `bt-crawl`, `bt-doc`) to `/tmp/` with `--json` first, check `approx_tokens` / `characters`, and read only the needed sections.
