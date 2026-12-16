@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T23:32:20Z",
+  "updatedAt": "2026-12-16T00:14:31Z",
   "entries": [
     {
       "id": "godot-blender-gamedev",
@@ -359,6 +359,58 @@
           "https://mcp.linear.app/mcp"
         ],
         "requiredSecrets": []
+      }
+    },
+    {
+      "id": "visual-briefcase",
+      "kind": "skill",
+      "name": "Visual Briefcase",
+      "description": "Gather visual references, plan, build, and verify in a linear workflow.",
+      "category": "Design",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/visual-briefcase/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-media",
+        "bt-web",
+        "bt-youtube"
+      ],
+      "skill": {
+        "url": "./skills/visual-briefcase/SKILL.md",
+        "sha256": "10ed3a81f624649b628ab523f8b1285de6b2bd5989939e25a8ec5ba7ecef903a",
+        "characters": 1059
+      }
+    },
+    {
+      "id": "firecrawl-mcp",
+      "kind": "mcp",
+      "name": "Firecrawl MCP",
+      "description": "Search, crawl, and extract web content using the Firecrawl MCP server.",
+      "category": "Research",
+      "version": "3.43.1",
+      "license": "MIT",
+      "author": "Firecrawl",
+      "sourceUrl": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "npx"
+      ],
+      "mcp": {
+        "transport": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "firecrawl-mcp"
+        ],
+        "requiredSecrets": [
+          {
+            "env": "FIRECRAWL_API_KEY",
+            "label": "Firecrawl API key",
+            "helpUrl": "https://firecrawl.dev/app/api-keys"
+          }
+        ]
       }
     }
   ]
