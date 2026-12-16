@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T07:44:23Z",
+  "updatedAt": "2026-12-16T07:52:47Z",
   "entries": [
     {
       "id": "godot-blender-gamedev",
@@ -684,6 +684,94 @@
         "url": "./skills/tdd-systematic-debug/SKILL.md",
         "sha256": "b2ca2816165f32d1bb8326d7209519314f6eafefd047e0084dc4286a382031a5",
         "characters": 992
+      }
+    },
+    {
+      "id": "crawl4ai-web-markdown",
+      "kind": "skill",
+      "name": "Crawl4AI Web Markdown",
+      "description": "Crawl web pages and JS-rendered docs locally into clean LLM-ready Markdown using bt-crawl (crawl4ai).",
+      "category": "Research",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/crawl4ai-web-markdown/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-crawl",
+        "crwl"
+      ],
+      "skill": {
+        "url": "./skills/crawl4ai-web-markdown/SKILL.md",
+        "sha256": "775639a42f5820a1c6e4230d40c9192f6dcca476130c46cb03e45567aa46ed69",
+        "characters": 876
+      }
+    },
+    {
+      "id": "ruff-biome-lint",
+      "kind": "skill",
+      "name": "Ruff & Biome Fast Lint",
+      "description": "Run sub-second local linting and safe auto-fixes for Python (ruff) and JS/TS/JSON/CSS (biome) via bt-lint.",
+      "category": "DevOps",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/ruff-biome-lint/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-lint",
+        "ruff",
+        "biome"
+      ],
+      "skill": {
+        "url": "./skills/ruff-biome-lint/SKILL.md",
+        "sha256": "4163cadd883e055cf41fe77bc2fa656bb3947975a4fce3b3a78944274465fbf2",
+        "characters": 745
+      }
+    },
+    {
+      "id": "local-deep-research",
+      "kind": "skill",
+      "name": "Local Deep Research",
+      "description": "Run a structured, multi-step cited research loop locally using bt-web, bt-crawl, bt-doc, and bt-youtube.",
+      "category": "Research",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/local-deep-research/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-web",
+        "bt-crawl",
+        "bt-doc"
+      ],
+      "skill": {
+        "url": "./skills/local-deep-research/SKILL.md",
+        "sha256": "805b7dbcc2221fb667182bcf80bd2dbbb42215bb200dd99f7bc7eb1be56cee91",
+        "characters": 1310
+      }
+    },
+    {
+      "id": "blender-mcp",
+      "kind": "mcp",
+      "name": "Blender MCP Ultra",
+      "description": "Control Blender 3D modeling, materials, lighting, animation, and headless renders over MCP (MIT-licensed).",
+      "category": "Gaming",
+      "version": "3.2.0",
+      "license": "MIT",
+      "author": "CarlosH / blender-mcp-ultra",
+      "sourceUrl": "https://github.com/carlosh7/blender-mcp",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "uvx"
+      ],
+      "mcp": {
+        "transport": "stdio",
+        "command": "uvx",
+        "args": [
+          "blender-mcp-ultra"
+        ],
+        "requiredSecrets": []
       }
     }
   ]
