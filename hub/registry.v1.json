@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T07:52:47Z",
+  "updatedAt": "2026-12-16T07:58:22Z",
   "entries": [
     {
       "id": "godot-blender-gamedev",
@@ -772,6 +772,128 @@
           "blender-mcp-ultra"
         ],
         "requiredSecrets": []
+      }
+    },
+    {
+      "id": "harness-tool-router",
+      "kind": "skill",
+      "name": "Harness Tool & Memory Router",
+      "description": "Master routing table mapping every task (coding, web, video, images, data, 3D, security, computer use) to the best local tool, skill, MCP server, and memory rule.",
+      "category": "DevOps",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/harness-tool-router/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-doctor"
+      ],
+      "skill": {
+        "url": "./skills/harness-tool-router/SKILL.md",
+        "sha256": "60538ea3de0167756a9e2192956c4c38d0e7d5574de0f43331cb9c7beeb4a1d1",
+        "characters": 2955
+      }
+    },
+    {
+      "id": "github-repo-ingest",
+      "kind": "skill",
+      "name": "GitHub Repo Ingest",
+      "description": "Digest any public GitHub repository URL or local folder into a prompt-ready text file using bt-ingest (gitingest).",
+      "category": "Research",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/github-repo-ingest/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-ingest",
+        "gitingest"
+      ],
+      "skill": {
+        "url": "./skills/github-repo-ingest/SKILL.md",
+        "sha256": "a1d37b7e9b277e463374d203ab7bd931853f414502f3fa2c1f342f1536b14b26",
+        "characters": 898
+      }
+    },
+    {
+      "id": "osv-dependency-audit",
+      "kind": "skill",
+      "name": "OSV Dependency Audit",
+      "description": "Scan project lockfiles for known CVEs and security vulnerabilities locally with bt-audit-deps (Google OSV-Scanner).",
+      "category": "DevOps",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/osv-dependency-audit/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-audit-deps",
+        "osv-scanner"
+      ],
+      "skill": {
+        "url": "./skills/osv-dependency-audit/SKILL.md",
+        "sha256": "d664f0c65d627df1d12a95cd51ece1eee15f7d8fc9a195559bd16da3ba15ee8b",
+        "characters": 895
+      }
+    },
+    {
+      "id": "image-magick-assets",
+      "kind": "skill",
+      "name": "ImageMagick Local Assets",
+      "description": "Inspect, resize, convert, and optimize local PNG/JPG/WebP/ICO assets deterministically with bt-image.",
+      "category": "Design",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/image-magick-assets/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-image",
+        "magick"
+      ],
+      "skill": {
+        "url": "./skills/image-magick-assets/SKILL.md",
+        "sha256": "f19c4e5e7453bf9c4edeb1e9651e4010271c475fc84e26b8799e898f58ac0a63",
+        "characters": 895
+      }
+    },
+    {
+      "id": "manim-math-video",
+      "kind": "skill",
+      "name": "Manim Explainer Video",
+      "description": "Render programmatic explainer animations and technical diagrams headlessly to MP4 using local Manim and FFmpeg.",
+      "category": "Media",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/manim-math-video/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "manim",
+        "ffmpeg"
+      ],
+      "skill": {
+        "url": "./skills/manim-math-video/SKILL.md",
+        "sha256": "1f1d5e7e981df2c52af0d0274d433ca3b02b602af7c8c3474494b8245198520e",
+        "characters": 963
+      }
+    },
+    {
+      "id": "code-review-adversarial",
+      "kind": "skill",
+      "name": "Adversarial Code Review",
+      "description": "Run a structured, evidence-backed adversarial review of git diffs and pull requests before merging.",
+      "category": "DevOps",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/code-review-adversarial/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [],
+      "skill": {
+        "url": "./skills/code-review-adversarial/SKILL.md",
+        "sha256": "97c5c402b9bf92a0a8d7d4ac19c19502e89445dbd4dbc684f7a455adf3cc54d0",
+        "characters": 1096
       }
     }
   ]
