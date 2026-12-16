@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T07:41:22Z",
+  "updatedAt": "2026-12-16T07:44:23Z",
   "entries": [
     {
       "id": "godot-blender-gamedev",
@@ -606,6 +606,84 @@
           "@coding-solo/godot-mcp"
         ],
         "requiredSecrets": []
+      }
+    },
+    {
+      "id": "gitleaks-secret-gate",
+      "kind": "skill",
+      "name": "Gitleaks Secret Gate",
+      "description": "Scan repositories and staged git changes for leaked credentials locally with redacted bt-secrets output.",
+      "category": "DevOps",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/gitleaks-secret-gate/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-secrets",
+        "gitleaks"
+      ],
+      "skill": {
+        "url": "./skills/gitleaks-secret-gate/SKILL.md",
+        "sha256": "a95d98ea7294edbb8c0a294cfb969c060fae414b2e8f7ec4727f323863363519",
+        "characters": 843
+      }
+    },
+    {
+      "id": "mermaid-diagrams",
+      "kind": "skill",
+      "name": "Mermaid Diagrams",
+      "description": "Render architecture, flow, and sequence diagrams headlessly to SVG or PNG with bt-diagram (mermaid-cli).",
+      "category": "Design",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/mermaid-diagrams/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-diagram",
+        "npx"
+      ],
+      "skill": {
+        "url": "./skills/mermaid-diagrams/SKILL.md",
+        "sha256": "d54c0edaa777bc63521a8c3ead4ca8ebcc4707caf3891a3f36ff6181424b8a46",
+        "characters": 924
+      }
+    },
+    {
+      "id": "ui-design-craft",
+      "kind": "skill",
+      "name": "UI Design Craft",
+      "description": "Build clean, native-feeling interfaces and run an anti-AI-slop visual critique before shipping UI changes.",
+      "category": "Design",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/ui-design-craft/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [],
+      "skill": {
+        "url": "./skills/ui-design-craft/SKILL.md",
+        "sha256": "d895117f574a9c3e735ff0d7a30473c4a51e670f326903b96b8a19f06171993d",
+        "characters": 1082
+      }
+    },
+    {
+      "id": "tdd-systematic-debug",
+      "kind": "skill",
+      "name": "TDD & Systematic Debugging",
+      "description": "Reproduce first, isolate root cause, and run a tight red-green-verify loop built for local coding models.",
+      "category": "DevOps",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/tdd-systematic-debug/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [],
+      "skill": {
+        "url": "./skills/tdd-systematic-debug/SKILL.md",
+        "sha256": "b2ca2816165f32d1bb8326d7209519314f6eafefd047e0084dc4286a382031a5",
+        "characters": 992
       }
     }
   ]
