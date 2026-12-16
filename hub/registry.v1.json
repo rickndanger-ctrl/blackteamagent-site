@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T00:14:31Z",
+  "updatedAt": "2026-12-16T00:20:47Z",
   "entries": [
     {
       "id": "godot-blender-gamedev",
@@ -88,7 +88,7 @@
       "id": "github-mcp",
       "kind": "mcp",
       "name": "GitHub MCP",
-      "description": "GitHub repository tools. This requested legacy server is archived and deprecated; prefer GitHub’s maintained official server.",
+      "description": "GitHub repository tools. This requested legacy server is archived and deprecated; prefer GitHub\u2019s maintained official server.",
       "category": "DevOps",
       "version": "2025.4.8",
       "license": "MIT",
@@ -118,7 +118,7 @@
       "id": "playwright-mcp",
       "kind": "mcp",
       "name": "Playwright MCP",
-      "description": "Automate and inspect web pages using Microsoft’s Playwright browser tools.",
+      "description": "Automate and inspect web pages using Microsoft\u2019s Playwright browser tools.",
       "category": "DevOps",
       "version": "0.0.87",
       "license": "Apache-2.0",
@@ -249,7 +249,7 @@
       "id": "stripe-mcp",
       "kind": "mcp",
       "name": "Stripe MCP",
-      "description": "Stripe’s legacy local MCP server is deprecated and unmaintained; Stripe recommends its hosted MCP server.",
+      "description": "Stripe\u2019s legacy local MCP server is deprecated and unmaintained; Stripe recommends its hosted MCP server.",
       "category": "DevOps",
       "version": "0.3.4",
       "license": "MIT",
@@ -279,7 +279,7 @@
       "id": "figma-mcp",
       "kind": "mcp",
       "name": "Framelink MCP for Figma",
-      "description": "Read Figma design context using Framelink’s third-party open-source server.",
+      "description": "Read Figma design context using Framelink\u2019s third-party open-source server.",
       "category": "Design",
       "version": "0.13.2",
       "license": "MIT",
@@ -310,7 +310,7 @@
       "id": "notion-mcp",
       "kind": "mcp",
       "name": "Notion MCP",
-      "description": "Notion’s self-hosted API server; Notion recommends its hosted server and no longer actively maintains this package.",
+      "description": "Notion\u2019s self-hosted API server; Notion recommends its hosted server and no longer actively maintains this package.",
       "category": "Data",
       "version": "2.6.2",
       "license": "MIT",
@@ -340,7 +340,7 @@
       "id": "linear-mcp",
       "kind": "mcp",
       "name": "Linear MCP",
-      "description": "Connect to Linear’s hosted MCP server through mcp-remote. A browser OAuth sign-in is required; the license applies to the bridge.",
+      "description": "Connect to Linear\u2019s hosted MCP server through mcp-remote. A browser OAuth sign-in is required; the license applies to the bridge.",
       "category": "DevOps",
       "version": "0.18.3",
       "license": "MIT",
@@ -411,6 +411,48 @@
             "helpUrl": "https://firecrawl.dev/app/api-keys"
           }
         ]
+      }
+    },
+    {
+      "id": "chrome-devtools-mcp",
+      "kind": "mcp",
+      "name": "Google Chrome DevTools MCP",
+      "description": "Control and inspect Google Chrome using the official Chrome DevTools MCP server.",
+      "category": "research",
+      "version": "latest",
+      "license": "BSD-3-Clause",
+      "author": "Google Chrome",
+      "sourceUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "npx"
+      ],
+      "mcp": {
+        "transport": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "chrome-devtools-mcp@latest"
+        ],
+        "requiredSecrets": []
+      }
+    },
+    {
+      "id": "chrome-desktop-browser",
+      "kind": "skill",
+      "name": "Chrome Desktop Browser",
+      "description": "Browse, research, and visually verify desktop Chrome with the Chrome DevTools MCP server.",
+      "category": "research",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/chrome-desktop-browser/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [],
+      "skill": {
+        "url": "./skills/chrome-desktop-browser/SKILL.md",
+        "sha256": "8b8cf299c8190026a4a0ef6e0600ad6010ff23778058af3b23ea8ff8d4d1d892",
+        "characters": 1712
       }
     }
   ]
