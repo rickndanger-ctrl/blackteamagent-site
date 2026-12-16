@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T00:20:47Z",
+  "updatedAt": "2026-12-16T07:41:22Z",
   "entries": [
     {
       "id": "godot-blender-gamedev",
@@ -88,7 +88,7 @@
       "id": "github-mcp",
       "kind": "mcp",
       "name": "GitHub MCP",
-      "description": "GitHub repository tools. This requested legacy server is archived and deprecated; prefer GitHub\u2019s maintained official server.",
+      "description": "GitHub repository tools. This requested legacy server is archived and deprecated; prefer GitHub’s maintained official server.",
       "category": "DevOps",
       "version": "2025.4.8",
       "license": "MIT",
@@ -118,7 +118,7 @@
       "id": "playwright-mcp",
       "kind": "mcp",
       "name": "Playwright MCP",
-      "description": "Automate and inspect web pages using Microsoft\u2019s Playwright browser tools.",
+      "description": "Automate and inspect web pages using Microsoft’s Playwright browser tools.",
       "category": "DevOps",
       "version": "0.0.87",
       "license": "Apache-2.0",
@@ -249,7 +249,7 @@
       "id": "stripe-mcp",
       "kind": "mcp",
       "name": "Stripe MCP",
-      "description": "Stripe\u2019s legacy local MCP server is deprecated and unmaintained; Stripe recommends its hosted MCP server.",
+      "description": "Stripe’s legacy local MCP server is deprecated and unmaintained; Stripe recommends its hosted MCP server.",
       "category": "DevOps",
       "version": "0.3.4",
       "license": "MIT",
@@ -279,7 +279,7 @@
       "id": "figma-mcp",
       "kind": "mcp",
       "name": "Framelink MCP for Figma",
-      "description": "Read Figma design context using Framelink\u2019s third-party open-source server.",
+      "description": "Read Figma design context using Framelink’s third-party open-source server.",
       "category": "Design",
       "version": "0.13.2",
       "license": "MIT",
@@ -310,7 +310,7 @@
       "id": "notion-mcp",
       "kind": "mcp",
       "name": "Notion MCP",
-      "description": "Notion\u2019s self-hosted API server; Notion recommends its hosted server and no longer actively maintains this package.",
+      "description": "Notion’s self-hosted API server; Notion recommends its hosted server and no longer actively maintains this package.",
       "category": "Data",
       "version": "2.6.2",
       "license": "MIT",
@@ -340,7 +340,7 @@
       "id": "linear-mcp",
       "kind": "mcp",
       "name": "Linear MCP",
-      "description": "Connect to Linear\u2019s hosted MCP server through mcp-remote. A browser OAuth sign-in is required; the license applies to the bridge.",
+      "description": "Connect to Linear’s hosted MCP server through mcp-remote. A browser OAuth sign-in is required; the license applies to the bridge.",
       "category": "DevOps",
       "version": "0.18.3",
       "license": "MIT",
@@ -453,6 +453,159 @@
         "url": "./skills/chrome-desktop-browser/SKILL.md",
         "sha256": "8b8cf299c8190026a4a0ef6e0600ad6010ff23778058af3b23ea8ff8d4d1d892",
         "characters": 1712
+      }
+    },
+    {
+      "id": "ast-grep-refactor",
+      "kind": "skill",
+      "name": "AST-Grep Structural Refactor",
+      "description": "Search and refactor code structurally across files with bt-ast (ast-grep) instead of fragile regexes.",
+      "category": "DevOps",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/ast-grep-refactor/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-ast",
+        "ast-grep"
+      ],
+      "skill": {
+        "url": "./skills/ast-grep-refactor/SKILL.md",
+        "sha256": "e42bb3b1250b77b4ad249469317a88feca463a5763de18ca01f4c980c5356958",
+        "characters": 1031
+      }
+    },
+    {
+      "id": "repo-context-pack",
+      "kind": "skill",
+      "name": "Repo Context Pack",
+      "description": "Pack any repository or subfolder into a token-counted, AI-friendly context file using bt-pack (repomix).",
+      "category": "DevOps",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/repo-context-pack/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-pack",
+        "npx"
+      ],
+      "skill": {
+        "url": "./skills/repo-context-pack/SKILL.md",
+        "sha256": "a0299e7c73ad5429d8f7bedfd92373e9ff472e1236fd6a7e38806c19d9763e2f",
+        "characters": 1025
+      }
+    },
+    {
+      "id": "duckdb-local-sql",
+      "kind": "skill",
+      "name": "DuckDB Local SQL",
+      "description": "Inspect schemas and run fast local SQL over CSV, JSON, Parquet, and logs with bt-sql (DuckDB).",
+      "category": "Data",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/duckdb-local-sql/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-sql",
+        "duckdb"
+      ],
+      "skill": {
+        "url": "./skills/duckdb-local-sql/SKILL.md",
+        "sha256": "d66f5a38aa9a76a07824fb0f516866a9ffed17770bf12de4179b5f6a2011946a",
+        "characters": 997
+      }
+    },
+    {
+      "id": "doc-to-markdown",
+      "kind": "skill",
+      "name": "Document to Markdown",
+      "description": "Convert local PDF, DOCX, XLSX, PPTX, HTML, and EPUB files into clean Markdown using bt-doc (markitdown).",
+      "category": "Research",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/doc-to-markdown/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-doc",
+        "markitdown"
+      ],
+      "skill": {
+        "url": "./skills/doc-to-markdown/SKILL.md",
+        "sha256": "13c8327853f1f041a874a44e9a1fce150455b5d480d2d7543950ac02baa1d502",
+        "characters": 1008
+      }
+    },
+    {
+      "id": "ffmpeg-local-media",
+      "kind": "skill",
+      "name": "FFmpeg Local Media",
+      "description": "Probe, trim, extract audio, capture thumbnails, and transcode local media safely with bt-ffmpeg.",
+      "category": "Media",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": "Pybird Dev Lab",
+      "sourceUrl": "./skills/ffmpeg-local-media/SKILL.md",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "bt-ffmpeg",
+        "ffmpeg"
+      ],
+      "skill": {
+        "url": "./skills/ffmpeg-local-media/SKILL.md",
+        "sha256": "7e77fa77a9a3d079583ab1ab947bcd36f9369ad75491415e83ba71c6b3188157",
+        "characters": 1081
+      }
+    },
+    {
+      "id": "context7-mcp",
+      "kind": "mcp",
+      "name": "Context7 Docs MCP",
+      "description": "Fetch up-to-date, version-specific library documentation and code examples directly into local agents.",
+      "category": "Research",
+      "version": "4.9.11",
+      "license": "MIT",
+      "author": "Upstash",
+      "sourceUrl": "https://github.com/upstash/context7",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "npx"
+      ],
+      "mcp": {
+        "transport": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "@upstash/context7-mcp"
+        ],
+        "requiredSecrets": []
+      }
+    },
+    {
+      "id": "godot-mcp",
+      "kind": "mcp",
+      "name": "Godot MCP",
+      "description": "Control the Godot editor, run projects, inspect scene trees, and capture debug output over MCP.",
+      "category": "Gaming",
+      "version": "0.1.1",
+      "license": "MIT",
+      "author": "Coding-Solo",
+      "sourceUrl": "https://github.com/Coding-Solo/godot-mcp",
+      "minBlackTeamVersion": "0.0.0",
+      "requiresCli": [
+        "npx"
+      ],
+      "mcp": {
+        "transport": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "@coding-solo/godot-mcp"
+        ],
+        "requiredSecrets": []
       }
     }
   ]
