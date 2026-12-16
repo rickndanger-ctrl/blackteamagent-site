@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="92 90 840 840" width="64" height="64" role="img" aria-label="Black Team">
+<defs><radialGradient id="mist" cx=".5" cy=".5" r=".5">
+  <stop stop-color="#fafaff" stop-opacity=".88"/>
+  <stop offset=".30" stop-color="#f6f6ff" stop-opacity=".63"/>
+  <stop offset=".56" stop-color="#edefff" stop-opacity=".28"/>
+  <stop offset=".83" stop-color="#e0deff" stop-opacity=".055"/>
+  <stop offset="1" stop-color="#dbd9ff" stop-opacity="0"/>
+ </radialGradient></defs>
+<g fill="url(#mist)">
+ <ellipse cx="281" cy="385" rx="177" ry="173" opacity=".81"/>
+ <ellipse cx="386" cy="445" rx="156" ry="145" opacity=".69"/>
+ <ellipse cx="478" cy="499" rx="189" ry="185" opacity=".72"/>
+ <ellipse cx="618" cy="410" rx="170" ry="142" opacity=".77"/>
+ <ellipse cx="698" cy="355" rx="163" ry="136" opacity=".42"/>
+ <ellipse cx="758" cy="313" rx="164" ry="166" opacity=".84"/>
+ <ellipse cx="448" cy="616" rx="129" ry="185" opacity=".72"/>
+ <ellipse cx="430" cy="723" rx="170" ry="178" opacity=".86"/>
+</g>
+<g transform="translate(191 238) scale(3.26)"><defs><linearGradient id="glint" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#454545"/><stop offset=".52" stop-color="#d4d4d4"/><stop offset="1" stop-color="#737373"/></linearGradient></defs><path fill="#000" d="M 9 44 C 9 32 18 24 30 24 C 41 24 46 31 51 40 C 60 56 70 63 84 63 C 106 63 144 39 159 17 C 164 10 168 6 176 6 C 186 6 193 13 193 23 C 193 33 186 39 176 40 C 154 42 119 60 106 76 C 91 94 85 124 91 143 C 95 157 87 170 72 170 C 59 170 50 161 50 149 C 50 138 58 133 63 123 C 76 98 63 71 31 65 C 18 63 9 57 9 44 Z"/>
+<path fill="url(#glint)" d="M15.6 42.6 C15.4 35.4 21.8 28.7 29.8 29.6 C31.5 29.8 31.6 30.6 30.1 31.0 C23.8 32.8 19.9 36.5 17.2 43.0 C16.6 44.4 15.6 44.2 15.6 42.6Z"/></g>
+</svg>

@@ -1,0 +1,45 @@
+@font-face { font-family: 'Black Team Sans'; src: url('fonts/adwaita-sans-variable.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Black Team Mono'; src: url('fonts/jetbrains-mono-regular.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Black Team Mono'; src: url('fonts/jetbrains-mono-bold.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+
+:root {
+  color-scheme:dark;
+  --font-body:'Black Team Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono:'Black Team Mono', monospace;
+  --bg:#12141d; --surface:#1b1e2a; --surface-2:#1c1e29; --field:#161824;
+  --ink:#f3f2ff; --ink-2:#d4d6e6; --muted:#b1b6cc;
+  --accent:#c3bbfa; --accent-2:#d0ceff; --on-accent:#1e1b33; --accent-fill:#d0ceff18;
+  --line:#303447; --line-2:#41465d; --radius:9px; --radius-lg:15px;
+  --wide:min(1160px,90%); --content:min(1060px,90%);
+}
+* {box-sizing:border-box}
+body {margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 var(--font-body); -webkit-font-smoothing:antialiased; overflow-wrap:anywhere}
+a {color:var(--accent-2); text-underline-offset:4px; text-decoration-color:#77799c}
+a:hover {color:white; text-decoration-color:currentColor}
+:is(a,button,input,summary):focus-visible {outline:2px solid var(--accent); outline-offset:4px; border-radius:4px}
+.nav,.brand,.nav-links,.guide,.foot>div {display:flex; align-items:center}
+.nav,.foot {width:var(--wide); margin:auto}
+.nav {height:84px; justify-content:space-between; position:relative}
+.brand,.nav a,.foot a {text-decoration:none}
+.brand,.foot .brand {color:var(--ink); letter-spacing:-.045em; font-size:23px; font-weight:745; gap:5px; line-height:1.1; white-space:nowrap; margin-left:-6px}
+.brand img {display:block}
+.nav-links {gap:clamp(24px,3vw,48px); font-size:15px; font-weight:510}
+.nav-links a,.foot a:not(.brand) {color:var(--ink-2)}
+.nav-links a:hover,.foot a:hover,.guide:hover {color:white}
+.guide {padding:7px 18px; border-radius:9px; border:1px solid var(--line-2); font-size:15px; gap:10px; color:var(--accent-2); font-weight:580}
+.guide:hover {background:var(--surface)}
+.foot {padding:48px 0; border-top:1px solid var(--line); color:var(--muted); font-size:14px}
+.foot>div {justify-content:space-between}
+.foot nav {display:flex; gap:9px 25px; flex-wrap:wrap; margin:26px 0}
+.foot p {font-size:13px}
+@media(min-width:900px){.nav-links{position:absolute; left:50%; transform:translateX(-50%); white-space:nowrap}}
+@media(max-width:760px){
+  .nav {height:70px}
+  .nav .wide {display:none}
+  .nav-links {margin-left:auto; margin-right:18px}
+  .nav .brand {font-size:19px; gap:3px}
+  .nav .brand img {width:39px;height:39px}
+  .nav-links,.guide {font-size:14px}
+  .guide {padding:6px 12px; gap:6px}
+}
+@media(max-width:365px){.guide span {display:none}.guide {padding:5px 7px}.nav-links{margin-right:11px}.nav .brand{font-size:17px}.nav .brand img{width:34px;height:34px}}

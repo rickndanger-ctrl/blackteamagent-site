@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+<radialGradient id="halo"><stop stop-color="#a79de4" stop-opacity=".5"/><stop offset="1" stop-color="#a79de4" stop-opacity="0"/></radialGradient>
+<radialGradient id="tint"><stop offset="0" stop-color="#aaa8eb" stop-opacity="1"/><stop offset="0.24" stop-color="#aaa8eb" stop-opacity="0.82"/><stop offset="0.56" stop-color="#aaa8eb" stop-opacity="0.34"/><stop offset="0.82" stop-color="#aaa8eb" stop-opacity="0.06"/><stop offset="1" stop-color="#aaa8eb" stop-opacity="0"/></radialGradient>
+<radialGradient id="light"><stop offset="0" stop-color="#e1ddff" stop-opacity="1"/><stop offset="0.24" stop-color="#e1ddff" stop-opacity="0.82"/><stop offset="0.56" stop-color="#e1ddff" stop-opacity="0.34"/><stop offset="0.82" stop-color="#e1ddff" stop-opacity="0.06"/><stop offset="1" stop-color="#e1ddff" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="600" cy="201.6" rx="360" ry="201.6" fill="url(#halo)"/>
+<ellipse cx="50" cy="340.2" rx="440" ry="195.3" fill="url(#tint)" opacity="0.18"/>
+<ellipse cx="1172" cy="434.7" rx="506" ry="195.3" fill="url(#tint)" opacity="0.21"/>
+<ellipse cx="105" cy="302.4" rx="187" ry="100.8" fill="url(#light)" opacity="0.14"/>
+<ellipse cx="171" cy="321.3" rx="209" ry="56.7" fill="url(#tint)" opacity="0.18"/>
+<ellipse cx="248" cy="346.5" rx="220" ry="47.25" fill="url(#light)" opacity="0.11"/>
+<ellipse cx="347" cy="359.1" rx="176" ry="31.5" fill="url(#light)" opacity="0.055"/>
+<ellipse cx="94" cy="406.35" rx="341" ry="59.85" fill="url(#light)" opacity="0.10"/>
+<ellipse cx="1073" cy="371.7" rx="231" ry="100.8" fill="url(#tint)" opacity="0.17"/>
+<ellipse cx="1139" cy="340.2" rx="242" ry="50.4" fill="url(#light)" opacity="0.12"/>
+<ellipse cx="1040" cy="403.2" rx="242" ry="69.3" fill="url(#light)" opacity="0.15"/>
+<ellipse cx="930" cy="428.4" rx="209" ry="50.4" fill="url(#tint)" opacity="0.15"/>
+<ellipse cx="809" cy="447.3" rx="231" ry="34.02" fill="url(#light)" opacity="0.105"/>
+<ellipse cx="930" cy="497.7" rx="407" ry="40.95" fill="url(#tint)" opacity="0.09"/>
+</svg>

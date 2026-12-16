@@ -5,31 +5,54 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
-  <title>Privacy of this website | Black Team Agent</title>
-  <meta name="description" content="This website sets no cookies, has no analytics and loads nothing from other sites. The rules for the Black Team Agent app are in the repository.">
+  <title>Website privacy · Black Team</title>
+  <meta name="description" content="This website sets no cookies, has no analytics and loads its assets from the same site.">
+  <meta name="theme-color" content="#12141d">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Privacy of this website | Black Team Agent">
-  <meta property="og:description" content="This website sets no cookies, has no analytics and loads nothing from other sites.">
-  <meta property="og:image" content="https://blackteamagent.com/black-team-logo.png">
+  <meta property="og:title" content="Website privacy · Black Team">
+  <meta property="og:description" content="This website sets no cookies, has no analytics and loads its assets from the same site.">
   <meta property="og:url" content="https://blackteamagent.com/privacy.html">
-  <link rel="icon" href="black-team-192.png" type="image/png" sizes="192x192">
-  <link rel="apple-touch-icon" href="black-team-180.png" sizes="180x180">
-  <link rel="stylesheet" href="site.css">
+  <meta property="og:image" content="https://blackteamagent.com/social-ghost.png?v=ghost1">
+  <meta property="og:image:alt" content="Black Team emblem in a soft lavender glow">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://blackteamagent.com/social-ghost.png?v=ghost1">
+  <link rel="icon" href="/favicon.ico?v=ghost1" sizes="any">
+  <link rel="icon" href="/favicon-32.png?v=ghost1" type="image/png" sizes="32x32">
+  <link rel="icon" href="/favicon.png?v=ghost1" type="image/png" sizes="64x64">
+  <link rel="icon" href="/black-team-192.png?v=ghost1" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=ghost1" sizes="180x180">
+  <link rel="stylesheet" href="/site.css?v=ghost1">
 </head>
 <body class="page">
 <header class="top">
   <nav class="nav" aria-label="Main">
-    <a class="brand" href="index.html"><span class="wordmark"><span class="slash">/</span>blackteam</span></a>
-    <div class="nav-links"><a href="index.html">Home</a></div>
+    <a class="brand" href="/" aria-label="Black Team home"><img width="46" height="46" src="/mark-ghost.svg?v=ghost1" alt="">Black Team</a>
+    <div class="nav-links">
+      <a class="wide" href="/#what">How it works</a>
+      <a class="wide" href="/#watch">Demo</a>
+      <a href="/hub/">Skills &amp; Hub</a>
+      <a class="wide" href="/#new">Releases</a>
+    </div>
+    <a class="guide" href="/#install">Install<span aria-hidden="true"> ↓</span></a>
   </nav>
 </header>
 <main id="main" class="prose">
   <h1>Privacy of this website</h1>
-  <p>This website itself sets no cookies, has no analytics, and loads nothing from other sites: its fonts, images and script are served from the same place as the page. Its only links go to GitHub, where you choose whether to follow them.</p>
-  <p>The Black Team Agent app is local-only: zero cloud inference, zero analytics, zero telemetry. Your conversations and model settings stay on disk, on your computer. The internet is used only when you explicitly search for or download a model or runtime from Hugging Face or GitHub Releases.</p>
+  <p>This website itself sets no cookies, has no analytics, and loads nothing from other sites: its fonts, images and script are served from the same place as the page. External links open other sites, including GitHub and YouTube.</p>
+  <p>The Black Team Agent app supports local inference and has no analytics or telemetry. Your conversations and model settings stay on disk, on your computer. Searching for or downloading a model or runtime contacts Hugging Face or GitHub Releases. If you choose a separate inference server or connect external tools, those services can receive data.</p>
   <p>The full privacy rules for the app are a separate matter. They are in the repository, in <a href="https://github.com/rickndanger-ctrl/black-team/blob/main/docs/PRIVACY.md">docs/PRIVACY.md</a>, and they describe what the app does on your computer and what can leave it.</p>
   <p><a class="btn btn-ghost" href="https://github.com/rickndanger-ctrl/black-team/blob/main/docs/PRIVACY.md">Read the app's privacy rules</a></p>
   <p class="small"><a href="index.html">Back to Black Team Agent</a></p>
 </main>
+<footer class="foot">
+  <div><a class="brand" href="/" aria-label="Black Team home"><img width="46" height="46" src="/mark-ghost.svg?v=ghost1" alt="">Black Team</a><span>Alpha software</span></div>
+  <nav aria-label="More">
+    <a href="/#what">How it works</a><a href="/#watch">Demo</a><a href="/#screens">Screens</a><a href="/#new">What’s new</a><a href="/#next">Also in this release</a><a href="/#install">Install</a>
+    <a href="/hub/">Skills &amp; Hub</a><a href="https://github.com/rickndanger-ctrl/black-team">Source on GitHub</a><a href="https://github.com/rickndanger-ctrl/black-team/releases">Releases</a><a href="/#privacy">Your privacy</a><a href="https://github.com/rickndanger-ctrl/black-team/blob/main/docs/PRIVACY.md">Privacy rules</a><a href="/privacy.html">Website privacy</a>
+  </nav>
+  <p>GNU Affero General Public License, version 3 (AGPL-3.0-only). Copyright © 2026 the Black Team authors. Third-party components keep their own licences.</p>
+</footer>
 </body>
 </html>

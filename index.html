@@ -5,115 +5,136 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; media-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
-  <title>Black Team Agent</title>
-  <meta name="description" content="Black Team Agent is a 100% local-only model harness for Mac and Linux. Find and run GGUF models on your own computer, or point your installed Claude Code, Codex or DeepSeek CLI at your local model. Zero cloud inference. Alpha software.">
+  <title>Black Team Agent · Local AI for Mac and Linux</title>
+  <meta name="description" content="Run local models in a desktop app for Mac and Linux. Chat, review code changes and use tools in your own project folder.">
+  <meta name="theme-color" content="#12141d">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Black Team Agent">
-  <meta property="og:description" content="100% local-only. A fast, private model harness for Mac and Linux. Alpha software.">
-  <meta property="og:image" content="https://blackteamagent.com/black-team-logo.png">
+  <meta property="og:title" content="Black Team Agent · Local AI for Mac and Linux">
+  <meta property="og:description" content="Run local models in a desktop app for Mac and Linux. Chat, review code changes and use tools in your own project folder.">
   <meta property="og:url" content="https://blackteamagent.com/">
-  <meta name="theme-color" content="#000000">
+  <meta property="og:image" content="https://blackteamagent.com/social-ghost.png?v=ghost1">
+  <meta property="og:image:alt" content="Black Team emblem in a soft lavender glow">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="black-team-192.png" type="image/png" sizes="192x192">
-  <link rel="apple-touch-icon" href="black-team-180.png" sizes="180x180">
-  <link rel="stylesheet" href="site.css">
+  <meta name="twitter:image" content="https://blackteamagent.com/social-ghost.png?v=ghost1">
+  <link rel="icon" href="/favicon.ico?v=ghost1" sizes="any">
+  <link rel="icon" href="/favicon-32.png?v=ghost1" type="image/png" sizes="32x32">
+  <link rel="icon" href="/favicon.png?v=ghost1" type="image/png" sizes="64x64">
+  <link rel="icon" href="/black-team-192.png?v=ghost1" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=ghost1" sizes="180x180">
+  <link rel="stylesheet" href="/site.css?v=ghost1">
   <script src="site.js" defer></script>
+  <script src="motion.js?v=ghost1" defer></script>
 </head>
 <body data-version="0.1.0-alpha.31">
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top">
   <nav class="nav" aria-label="Main">
-    <a class="brand" href="#top" aria-label="Black Team Agent, top of page"><span class="wordmark"><span class="slash">/</span>blackteam</span></a>
+    <a class="brand" href="/" aria-label="Black Team home"><img width="46" height="46" src="/mark-ghost.svg?v=ghost1" alt="">Black Team</a>
     <div class="nav-links">
-      <a href="#watch">Watch</a>
-      <a href="#what">What it does</a>
-      <a href="#new">What's new</a>
-      <a href="#next">Also in this release</a>
-      <a href="#privacy">Privacy</a>
-      <a href="#install">Install</a>
-      <a href="#screens">Screens</a>
+      <a class="wide" href="/#what">How it works</a>
+      <a class="wide" href="/#watch">Demo</a>
       <a href="/hub/">Skills &amp; Hub</a>
+      <a class="wide" href="/#new">Releases</a>
     </div>
+    <a class="guide" href="/#install">Install<span aria-hidden="true"> ↓</span></a>
   </nav>
 </header>
-
 <main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <h1 id="hero-title">Put your local model <em>to work.</em></h1>
+    <p class="lede">Run AI on your Mac or Linux PC. Search a project, edit code and run tests with a model you choose.</p>
+    <div class="downloads"><a class="btn mac" data-dl="mac" href="https://github.com/rickndanger-ctrl/black-team/releases"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for macOS</a><a class="btn linux" data-dl="linux" href="https://github.com/rickndanger-ctrl/black-team/releases"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Linux</a></div>
+    <p class="meta"><a href="https://github.com/rickndanger-ctrl/black-team/releases"><span data-version-text>0.1.0-alpha.31</span></a> · Apple Silicon &amp; Linux x86-64</p>
+    <figure class="spotlight">
+      <a class="screen" href="img/mac-chat.png?v=ghost1"><img src="img/mac-chat.png?v=ghost1" width="1100" height="730" fetchpriority="high" alt="Black Team’s Ghost theme on Mac. Node above Ready to work, with Chat, Code and Agent tabs."></a>
+      <figcaption>Ghost on macOS · Select to enlarge. This preview shows a newer interface than the public alpha.</figcaption>
+    </figure>
+  </section>
 
-<section class="hero" id="top" aria-labelledby="hero-title">
-  <img class="hero-mascot" src="img/sneaky.png" width="256" height="256" alt="Sneaky, the Black Team mascot">
-  <h1 id="hero-title"><span class="wordmark"><span class="slash">/</span>blackteam</span><span class="sr-only"> Black Team Agent</span></h1>
-  <p class="tagline">Private AI. Total control.</p>
-  <p class="status-line"><span class="status"><span class="status-dot" aria-hidden="true"></span> Local only</span></p>
-  <p class="lede">Black Team Agent is a 100% local-only model harness for Mac and Linux. It finds the GGUF models already on your computer, downloads GPU-aware llama.cpp runtimes with SHA-256 verification, and tunes launch settings to your hardware &mdash; then runs that model inside Black Team's own coding harness, or points your installed Claude Code, Codex or DeepSeek CLI straight at it. No cloud agents, no accounts, no inference leaving your machine.</p>
-
-  <div class="downloads">
-    <a class="btn btn-primary" data-dl="linux" href="https://github.com/rickndanger-ctrl/black-team/releases">Download for Linux <span class="btn-sub">x86-64 &middot; tar.gz</span></a>
-    <a class="btn btn-primary" data-dl="mac" href="https://github.com/rickndanger-ctrl/black-team/releases">Download for macOS <span class="btn-sub">Apple Silicon &middot; zip</span></a>
-  </div>
-  <p class="meta">
-    <span class="badge">Alpha</span>
-    Version <span data-version-text>0.1.0-alpha.31</span>.
-    <a href="https://github.com/rickndanger-ctrl/black-team/releases">All releases</a>
-  </p>
-  <p class="note">Alpha software: expect rough edges, and read the <a href="https://github.com/rickndanger-ctrl/black-team/blob/main/docs/VERIFICATION.md">verification and known limits</a> before relying on it.</p>
-</section>
-
+  <section class="block" id="what" aria-labelledby="what-title">
+    <p class="label">How it works</p>
+    <h2 id="what-title">From a model file to a working project.</h2>
+    <div class="steps">
+      <article><h3>Choose a model</h3><p>Open Models to find GGUF files, llama.cpp, Ollama or LM Studio. Black Team tunes the model to your memory and GPU.</p></article>
+      <article><h3>Give it a folder</h3><p>Open Code and describe the job. Your model can search files, edit them and run commands in the project you choose.</p></article>
+      <article><h3>Review the work</h3><p>Check each change in a diff, undo edits and decide which commands to approve. You can also use a CLI you already have.</p></article>
+    </div>
+    <div class="split">
+      <div><p class="label">Mac preview · One guided test</p>
+        <h2>26 bins, 26 tickets.</h2>
+        <p>We gave a local Qwen Turbo model a sample inventory and a read-only connector. We asked it to check each bin, write a restock ticket and compare the total with the stock report.</p>
+        <p>All 26 tickets matched an independent check. The order came to 256 units.</p>
+        <div class="motion"><video muted playsinline preload="none" width="680" height="110" poster="img/thinking.png?v=ghost1" aria-label="Black Team’s local work animation" src="video/working.mp4?v=ghost1"></video><button hidden type="button" aria-label="Play work animation">▶</button></div>
+        <details class="fold">
+  <summary>What the test covered</summary>
+<p>This was one supervised run on a Mac mini with synthetic data. We supplied the steps and approved the connector launches. The model completed 61 tool calls over 62 steps. The screen shows a shortened example, not a recording of the test.</p>
+</details>
+      </div>
+      <figure><a class="screen" href="img/mac-organize.png?v=ghost1"><img src="img/mac-organize.png?v=ghost1" width="1100" height="810" loading="lazy" alt="A sample Code conversation in Ghost, with the selected project thread, ticket summary, model controls and token counts."></a><figcaption>Code · Sample conversation with recorded token totals</figcaption></figure>
+    </div>
+    <div class="reading"><h3>Models, tools and settings</h3>
+    <details class="fold">
+  <summary>Find local models</summary>
+<p>Black Team scans your computer for GGUF model files and local servers such as llama.cpp, Ollama or an LM Studio instance, and lists what it finds under Models. Attach to a LAN or cluster server just as easily as a model on disk.</p>
+</details>
+<details class="fold">
+  <summary>Verify models and runtimes</summary>
+<p>Browse and download public GGUFs, and GPU-aware llama.cpp runtimes for your hardware, each checked against a SHA-256 before it runs.</p>
+</details>
+<details class="fold">
+  <summary>Hardware tuning</summary>
+<p>Black Team reads your CPU, GPU and memory and sets launch flags &mdash; context size, GPU layers, threads &mdash; to match, instead of making you guess.</p>
+</details>
+<details class="fold">
+  <summary>Chat</summary>
+<p>A straightforward conversation with your local model. Every reply says which model wrote it; switch models from the top of the conversation.</p>
+</details>
+<details class="fold">
+  <summary>Black Team's built-in coding harness</summary>
+<p>Reads, searches and edits files and runs commands in your chosen folder, sized to your model's measured speed. File edits appear as diffs with Undo; commands that delete, install or reach the network wait for your approval.</p>
+</details>
+<details class="fold">
+  <summary>Use your preferred CLI</summary>
+<p>Harnesses presets launch your installed Claude Code, Codex or DeepSeek CLI already configured for your local model's endpoint.</p>
+</details>
+<details class="fold">
+  <summary>Model and runtime settings</summary>
+<p>One place for model defaults, runtime paths, hardware overrides and harness presets. Nothing calls out to a cloud service unless you add one yourself.</p>
+</details>
+<details class="fold">
+  <summary>Start from Terminal</summary>
+<p><code>black-team</code> starts a session in a terminal, or asks one question with <code>black-team -p</code>, using the same local models and settings as the app.</p>
+</details></div>
+  </section>
 <section class="block" id="watch" aria-labelledby="watch-title">
-  <h2 id="watch-title">See it work</h2>
-  <p class="lead-in">85 seconds, no sound. Watch four computers pool 39 GB of memory with Instant Cluster, Quinn build an animated Pelican Bike page in Omarchy, and Claude Code, Pi, and Hermes use the same local model. Time-compressed footage is labeled.</p>
-  <video class="film" controls preload="none" playsinline poster="video/poster.jpg?v=instant-cluster" width="1920" height="1080" aria-label="Black Team Agent Instant Cluster demo, 85 seconds">
-    <source src="video/black-team-agent.mp4?v=instant-cluster" type="video/mp4">
-    <a href="video/black-team-agent.mp4?v=instant-cluster">Download the demo (MP4, 3.6 MB)</a>
+  <h2 id="watch-title">Watch Black Team in action.</h2>
+  <p class="lead-in">Silent, 85 seconds. Watch four computers pool 39 GB of memory with Instant Cluster, Quinn build an animated Pelican Bike page in Omarchy, and Claude Code, Pi, and Hermes use the same local model. Includes diagrams, sample Mac screens and labeled time-lapse footage.</p>
+  <video class="film" controls preload="none" playsinline poster="video/poster.jpg?v=ghost1" width="1920" height="1080" aria-label="Black Team Agent Instant Cluster demo, 85 seconds">
+    <source src="video/black-team-agent.mp4?v=ghost1" type="video/mp4">
+    <track kind="chapters" srclang="en" label="Chapters" src="video/chapters.vtt?v=ghost1">
+    <a href="video/black-team-agent.mp4?v=ghost1">Download the demo (MP4)</a>
   </video>
   <p class="note film-note">See <a href="#new">What’s new</a> in this release, or <a href="https://youtu.be/WEKZ1CKsT0k" rel="noopener">watch the earlier demo on YouTube</a>.</p>
 </section>
-
-<section class="block surface" id="what" aria-labelledby="what-title">
-  <h2 id="what-title">What it does</h2>
-  <figure class="showcase">
-    <img src="img/mac-chat.png" width="1456" height="739" loading="lazy" alt="Black Team on Mac in the Ghost theme: the sidebar with projects and conversations, and an empty chat with the mascot asking how it can help">
-    <figcaption>The Mac app in its Ghost theme. Chat, Code and Agent along the top; models, harnesses and schedules down the side.</figcaption>
-  </figure>
-  <div class="grid">
-    <article class="card">
-      <h3>Finds your local models</h3>
-      <p>Black Team scans your computer for GGUF model files and local servers such as llama.cpp, Ollama or an LM Studio instance, and lists what it finds under Models. Attach to a LAN or cluster server just as easily as a model on disk.</p>
-    </article>
-    <article class="card">
-      <h3>Downloads models and runtimes, verified</h3>
-      <p>Browse and download public GGUFs, and GPU-aware llama.cpp runtimes for your hardware, each checked against a SHA-256 before it runs.</p>
-    </article>
-    <article class="card">
-      <h3>Tuned to your hardware</h3>
-      <p>Black Team reads your CPU, GPU and memory and sets launch flags &mdash; context size, GPU layers, threads &mdash; to match, instead of making you guess.</p>
-    </article>
-    <article class="card">
-      <h3>Chat</h3>
-      <p>A straightforward conversation with your local model. Every reply says which model wrote it; switch models from the top of the conversation.</p>
-    </article>
-    <article class="card">
-      <h3>Black Team's built-in coding harness</h3>
-      <p>Reads, searches and edits files and runs commands in your chosen folder, sized to your model's measured speed. File edits appear as diffs with Undo; commands that delete, install or reach the network wait for your approval.</p>
-    </article>
-    <article class="card">
-      <h3>Or your own CLI, pointed at your model</h3>
-      <p>Harnesses presets launch your installed Claude Code, Codex or DeepSeek CLI already configured for your local model's endpoint &mdash; zero cloud inference, zero tracking, zero subscription required.</p>
-    </article>
-    <article class="card">
-      <h3>Settings, not surprises</h3>
-      <p>One place for model defaults, runtime paths, hardware overrides and harness presets. Nothing calls out to a cloud service unless you add one yourself.</p>
-    </article>
-    <article class="card">
-      <h3>A terminal command</h3>
-      <p><code>black-team</code> starts a session in a terminal, or asks one question with <code>black-team -p</code>, using the same local models and settings as the app.</p>
-    </article>
+<section class="block" id="screens" aria-labelledby="screens-title">
+  <p class="label">Mac preview</p>
+  <h2 id="screens-title">A closer look.</h2>
+  <p>Open any screen at full size. These examples use sample data.</p>
+  <div class="gallery">
+    <figure><a class="screen" href="img/mac-cluster.png?v=ghost1"><img src="img/mac-cluster.png?v=ghost1" width="1100" height="730" loading="lazy" alt="Models and Instant Cluster on a standalone Mac in Ghost"></a><figcaption>Ghost · Models and Instant Cluster</figcaption></figure>
+    <figure><a class="screen" href="img/mac-chat.png?v=ghost1"><img src="img/mac-chat.png?v=ghost1" width="1100" height="730" loading="lazy" alt="The welcome screen on Mac in Ghost"></a><figcaption>Ghost · New chat</figcaption></figure>
+    <figure><a class="screen" href="img/covert.png?v=ghost1"><img src="img/covert.png?v=ghost1" width="1100" height="730" loading="lazy" alt="A sample chat in Covert"></a><figcaption>Covert · Chat</figcaption></figure>
+    <figure><a class="screen" href="img/light.png?v=ghost1"><img src="img/light.png?v=ghost1" width="1100" height="730" loading="lazy" alt="A sample chat in Light"></a><figcaption>Light · Chat</figcaption></figure>
   </div>
 </section>
-
 <section class="block" id="new" aria-labelledby="new-title">
   <h2 id="new-title">What's new</h2>
   <p class="intro">New in <span data-version-text>0.1.0-alpha.31</span>. The full list is in the <a href="https://github.com/rickndanger-ctrl/black-team/blob/main/CHANGELOG.md">changelog</a>.</p>
+<details class="fold">
+  <summary>Changes in this alpha</summary>
   <ul class="rules">
     <li><strong>Lean harness launches.</strong> Claude Code, Codex, OpenCode and the other harnesses start with a much smaller first prompt, so a local model answers sooner. Claude Code's first request drops from about 13,500 tokens to about 5,500. Your project's own AGENTS.md and CLAUDE.md still apply. Your own harness settings are never changed.</li>
     <li><strong>Warm-up before a harness opens.</strong> The model is loaded and ready first, with progress on screen, so you never wait in front of a blank harness.</li>
@@ -126,63 +147,46 @@
     <li><strong>More accurate free memory on a Mac.</strong> Black Team reads your Mac's free memory more accurately, counting cache it can drop at once.</li>
     <li><strong>Guard-rail tests.</strong> Tests catch a harness launch that loses its lean options or grows its first prompt.</li>
   </ul>
-</section>
 
+</details></section>
 <section class="block" id="next" aria-labelledby="next-title">
   <h2 id="next-title">Also in this release</h2>
   <p class="intro">Built and run on our own machines first, and now in the <span data-version-text>0.1.0-alpha.31</span> download.</p>
   <figure class="showcase">
-    <img src="img/linux-lend.png" width="1414" height="420" loading="lazy" alt="The lend-memory slider on a Linux PC, set to 25 GiB in the Optimal zone, between Safe and Pushing It">
+    <a class="screen" href="img/linux-lend.png"><img src="img/linux-lend.png" width="1414" height="420" loading="lazy" alt="The lend-memory slider on a Linux PC, set to 25 GiB in the Optimal zone, between Safe and Pushing It"></a>
     <figcaption>A Linux PC lending 25 GiB to a Mac's cluster.</figcaption>
   </figure>
-  <div class="grid">
-    <article class="card">
-      <h3>Instant Cluster</h3>
-      <p>Run one model across several computers on your own network. A Mac hosts the model; other Macs and a Linux PC lend memory to it. Each lender picks how much with a slider that shows what is safe, what is optimal and when you are pushing it.</p>
-    </article>
-    <article class="card">
-      <h3>Agent tab</h3>
-      <p>Let your local model read your mail and calendar and draft texts and emails for you. Nothing is sent until you approve a card that shows the recipient and the full message.</p>
-    </article>
-    <article class="card">
-      <h3>Projects and pinned conversations</h3>
-      <p>Right-click a conversation to pin it to the top, move it into a project, or start a new project from it.</p>
-    </article>
-    <article class="card">
-      <h3>Voice dictation</h3>
-      <p>Talk instead of typing, on Mac. Speech is turned into text on the device where the Mac supports it.</p>
-    </article>
-    <article class="card">
-      <h3>Ask or Bypass</h3>
-      <p>A small switch beside the message box. Bypass lets routine commands run without an approval card for the session. Deleting, downloads, remote logins, anything touching secrets and every send still ask, and it switches itself off when the app restarts.</p>
-    </article>
-    <article class="card">
-      <h3>Scheduled runs</h3>
-      <p>Have a local model do a job on a schedule and leave the result in your inbox. A scheduled run always asks before it changes anything.</p>
-    </article>
-  </div>
-</section>
-
-<section class="block" id="privacy" aria-labelledby="privacy-title">
-  <h2 id="privacy-title">Your privacy</h2>
-  <p class="intro">Black Team Agent is local-only: your prompts and inference never leave your computer. These are the rules, in short. The <a href="privacy.html">privacy page</a> has more, and the full rules are in <a href="https://github.com/rickndanger-ctrl/black-team/blob/main/docs/PRIVACY.md">docs/PRIVACY.md</a>.</p>
-  <ul class="rules">
-    <li>Zero cloud inference. Model requests go only to a loopback address on your computer, or to a local server you point it at.</li>
-    <li>Zero analytics, zero telemetry. Black Team does not phone home, and there is no Black Team account.</li>
-    <li>Conversations, model settings and files stay on disk, on your computer.</li>
-    <li>The internet is used only when you explicitly search for or download a model or runtime, from Hugging Face or GitHub Releases, and every download is verified with SHA-256.</li>
-    <li>Coming with the Agent tab: mail, messages and calendar tools use your own accounts and their usual connections, only if you switch them on, and every send waits for your approval.</li>
-    <li>Agent tools run as your user. The chosen workspace is a working folder, not a sandbox.</li>
-    <li>Your data is not encrypted by Black Team. Your account, disk encryption and backups still matter.</li>
-  </ul>
-</section>
-
+<details class="fold">
+  <summary>Instant Cluster</summary>
+<p>Run one model across several computers on your own network. A Mac hosts the model; other Macs and a Linux PC lend memory to it. Each lender picks how much with a slider that shows what is safe, what is optimal and when you are pushing it.</p>
+</details>
+<details class="fold">
+  <summary>Agent tab</summary>
+<p>Let your local model read your mail and calendar and draft texts and emails for you. Nothing is sent until you approve a card that shows the recipient and the full message.</p>
+</details>
+<details class="fold">
+  <summary>Projects and pinned conversations</summary>
+<p>Right-click a conversation to pin it to the top, move it into a project, or start a new project from it.</p>
+</details>
+<details class="fold">
+  <summary>Voice dictation</summary>
+<p>Talk instead of typing, on Mac. Speech is turned into text on the device where the Mac supports it.</p>
+</details>
+<details class="fold">
+  <summary>Ask or Bypass</summary>
+<p>A small switch beside the message box. Bypass lets routine commands run without an approval card for the session. Deleting, downloads, remote logins, anything touching secrets and every send still ask, and it switches itself off when the app restarts.</p>
+</details>
+<details class="fold">
+  <summary>Scheduled runs</summary>
+<p>Have a local model do a job on a schedule and leave the result in your inbox. A scheduled run always asks before it changes anything.</p>
+</details></section>
 <section class="block" id="install" aria-labelledby="install-title">
-  <h2 id="install-title">Install</h2>
+  <h2 id="install-title">Install Black Team.</h2>
+  <p class="note">This is alpha software. Read the <a href="https://github.com/rickndanger-ctrl/black-team/blob/main/docs/VERIFICATION.md">verification and known limits</a> before relying on it.</p>
   <p class="intro">Black Team Agent does not bundle models or llama.cpp runtimes. You find or download those yourself, from Models. Each release also has a <code>.sha256</code> file to check your download.</p>
 
   <div class="platforms">
-    <article class="card">
+    <article class="platform">
       <h3>Linux (x86-64)</h3>
       <ol>
         <li>Download <code data-file="linux">black-team-<span data-version-text>0.1.0-alpha.31</span>-linux-x64.tar.gz</code> and its <code>.sha256</code> file into one folder. <a data-dl="linux" href="https://github.com/rickndanger-ctrl/black-team/releases">Open the releases page</a> if the links do not work.</li>
@@ -194,7 +198,7 @@
       <p class="small">The installer also links the <code>black-team</code> terminal command next to <code>black-team-desktop</code> when that name is free. The Mac app includes it, as shown in the macOS steps.</p>
     </article>
 
-    <article class="card">
+    <article class="platform">
       <h3>macOS (Apple Silicon)</h3>
       <ol>
         <li>Download <code data-file="mac">Black-Team-<span data-version-text>0.1.0-alpha.31</span>-mac-arm64.zip</code> and its <code>.sha256</code> file. <a data-dl="mac" href="https://github.com/rickndanger-ctrl/black-team/releases">Open the releases page</a> if the links do not work.</li>
@@ -206,50 +210,31 @@
   </div>
 
   <div class="after">
-    <h3>Next: connect a model</h3>
+    <h3>Connect your first model</h3>
     <p>On first start, Models lists the local model servers and model files it finds on your computer. Choose one, or download a starter model, then open Chat. Ollama and llama.cpp servers are found at their usual local addresses. The <a href="https://github.com/rickndanger-ctrl/black-team/blob/main/docs/MODELS.md">model setup guide</a> explains the rest.</p>
   </div>
 </section>
-
-<section class="block" id="screens" aria-labelledby="screens-title">
-  <h2 id="screens-title">Screens</h2>
-  <div class="gallery">
-    <figure>
-      <a href="img/mac-chat.png"><img src="img/mac-chat.png" width="1456" height="739" loading="lazy" alt="A new chat on Mac, with the model, thinking depth and Ask pills under the message box"></a>
-      <figcaption>A new chat, on Mac</figcaption>
-    </figure>
-    <figure>
-      <a href="img/mac-cluster.png"><img src="img/mac-cluster.png" width="1456" height="739" loading="lazy" alt="The Models page on Mac: saved models and the Instant Cluster panel with its combined memory pool"></a>
-      <figcaption>Models and Instant Cluster, on Mac</figcaption>
-    </figure>
-    <figure>
-      <a href="img/mac-organize.png"><img src="img/mac-organize.png" width="1456" height="739" loading="lazy" alt="Right-clicking a conversation on Mac shows Pin, Move to project and Rename"></a>
-      <figcaption>Pin a conversation or move it to a project</figcaption>
-    </figure>
-    <figure>
-      <a href="img/linux-lend.png"><img src="img/linux-lend.png" width="1414" height="420" loading="lazy" alt="The lend-memory slider on Linux"></a>
-      <figcaption>Lending memory, on Linux</figcaption>
-    </figure>
-  </div>
-  <p class="note">Select one to see it full size.</p>
+<section class="block" id="privacy" aria-labelledby="privacy-title">
+  <h2 id="privacy-title">Privacy and permissions</h2>
+  <p class="intro">With a model running on this computer, inference happens here. The <a href="privacy.html">privacy page</a> has more, and the full rules are in <a href="https://github.com/rickndanger-ctrl/black-team/blob/main/docs/PRIVACY.md">docs/PRIVACY.md</a>.</p>
+  <ul class="rules">
+    <li>If you point Black Team at a separate server, your model requests go to that server.</li>
+    <li>Zero analytics, zero telemetry. Black Team does not phone home, and there is no Black Team account.</li>
+    <li>Conversations, model settings and files stay on disk, on your computer.</li>
+    <li>Model and runtime searches and downloads contact Hugging Face or GitHub Releases. Downloads are checked with SHA-256. Connected tools may also use the network.</li>
+    <li>In the Agent tab, mail, messages and calendar tools use your own accounts and their usual connections, only if you switch them on, and every send waits for your approval.</li>
+    <li>Agent tools run as your user. The chosen workspace is a working folder, not a sandbox.</li>
+    <li>Your data is not encrypted by Black Team. Your account, disk encryption and backups still matter.</li>
+  </ul>
 </section>
-
 </main>
-
 <footer class="foot">
-  <div class="foot-inner">
-    <img src="img/mascot.png" width="56" height="50" alt="" class="foot-mark">
-    <div>
-      <p class="foot-line"><strong>Black Team Agent</strong> &middot; <span class="badge">Alpha</span> Alpha software. Expect rough edges.</p>
-      <p class="small">
-        <a href="https://github.com/rickndanger-ctrl/black-team">Source on GitHub</a> &middot;
-        <a href="https://github.com/rickndanger-ctrl/black-team/releases">Releases</a> &middot;
-        <a href="https://github.com/rickndanger-ctrl/black-team/blob/main/docs/PRIVACY.md">Privacy rules</a> &middot;
-        <a href="privacy.html">Privacy of this website</a>
-      </p>
-      <p class="small">Licence: GNU Affero General Public License, version 3 (AGPL-3.0-only). Copyright &copy; 2026 the Black Team authors. Third-party components keep their own licences.</p>
-    </div>
-  </div>
+  <div><a class="brand" href="/" aria-label="Black Team home"><img width="46" height="46" src="/mark-ghost.svg?v=ghost1" alt="">Black Team</a><span>Alpha software</span></div>
+  <nav aria-label="More">
+    <a href="/#what">How it works</a><a href="/#watch">Demo</a><a href="/#screens">Screens</a><a href="/#new">What’s new</a><a href="/#next">Also in this release</a><a href="/#install">Install</a>
+    <a href="/hub/">Skills &amp; Hub</a><a href="https://github.com/rickndanger-ctrl/black-team">Source on GitHub</a><a href="https://github.com/rickndanger-ctrl/black-team/releases">Releases</a><a href="/#privacy">Privacy and permissions</a><a href="https://github.com/rickndanger-ctrl/black-team/blob/main/docs/PRIVACY.md">Privacy rules</a><a href="/privacy.html">Website privacy</a>
+  </nav>
+  <p>GNU Affero General Public License, version 3 (AGPL-3.0-only). Copyright © 2026 the Black Team authors. Third-party components keep their own licences.</p>
 </footer>
 </body>
 </html>
